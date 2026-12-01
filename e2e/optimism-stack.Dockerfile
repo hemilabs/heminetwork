@@ -10,7 +10,7 @@
 # Glamsterdam.  The optimism commit pins exactly this op-geth commit in its
 # go.mod, so op-node, op-batcher and op-proposer are linked against the
 # same code that runs as the L2 execution client.
-ARG OP_GETH_COMMIT=c1771608d7edd4224b05e9d224056984f87c1f5d
+ARG OP_GETH_COMMIT=e0df10aec074c2329bb583fba814fa7a6f91425c
 ARG OPTIMISM_COMMIT=f04d7b3a8dd75a24b80f8fa0f7fd7f6d6346394c
 
 # commit near tip on "master" (main) branch.  the most recent release is
