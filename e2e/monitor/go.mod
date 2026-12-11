@@ -2,7 +2,7 @@ module github.com/hemilabs/heminetwork/e2e/monitor
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 replace github.com/hemilabs/heminetwork/v2 => ../..
 
