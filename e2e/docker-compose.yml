@@ -191,7 +191,7 @@ services:
 
   geth-l1-setup:
     # yamllint disable-line rule:line-length
-    image: ${LOCALNET_GETH_L1_IMAGE:-ethereum/client-go:v1.17.10@sha256:5015dcab74ec5c9ef6584ada930ea353264a1c4e72383f256802e3178e10918c}
+    image: ${LOCALNET_GETH_L1_IMAGE:-ethereum/client-go:v1.17.12@sha256:0574f31f1fa9b8327b59eea5ec347c4d3e9ea9ec63e958c8ed0c7a2c9d0a31e2}
     working_dir: "/tmp/geth"
     depends_on:
       op-geth-l2-setup:
@@ -208,7 +208,7 @@ services:
 
   geth-l1:
     # yamllint disable-line rule:line-length
-    image: ${LOCALNET_GETH_L1_IMAGE:-ethereum/client-go:v1.17.10@sha256:5015dcab74ec5c9ef6584ada930ea353264a1c4e72383f256802e3178e10918c}
+    image: ${LOCALNET_GETH_L1_IMAGE:-ethereum/client-go:v1.17.12@sha256:0574f31f1fa9b8327b59eea5ec347c4d3e9ea9ec63e958c8ed0c7a2c9d0a31e2}
     container_name: e2e-geth-l1-1
     ports:
       - "8545:8545"
